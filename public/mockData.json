@@ -1,0 +1,74 @@
+[
+  {
+    "Date": "May 15, 2020 10:00 AM",
+    "Email": "adedeji@lendsqr.com",
+    "Phone": "08078903721",
+    "Status": "inactive",
+    "Username": "Adedeji",
+    "Organization": "Lendsqr"
+  },
+  {
+    "Date": "Apr 30, 2020 10:00 AM",
+    "Email": "debby@irorun.com",
+    "Phone": "08160780928",
+    "Status": "Pending",
+    "Username": "Debby Ogana",
+    "Organization": "Irorun"
+  },
+   {
+    "Date": "Apr 30, 2020 10:00 AM",
+    "Email": "grace@lendstar.com",
+    "Phone": "07060780922",
+    "Status": "Blacklisted",
+    "Username": "Grace Effiom",
+    "Organization": "Lendstar"
+  },
+   {
+    "Date": "Apr 10, 2020 10:00 AM",
+    "Email": "tosin@lendsqr.com",
+    "Phone": "07003309226",
+    "Status": "Pending",
+    "Username": "Tosin Dokunmu",
+    "Organization": "Lendsqr"
+  },
+   {
+    "Date": "Apr 30, 2020 10:00 AM",
+    "Email": "grace@lendstar.com",
+    "Phone": "07060780922",
+    "Status": "Active",
+    "Username": "Grace Effiom",
+    "Organization": "Lendsqr"
+  },
+   {
+    "Date": "Apr 10, 2020 10:00 AM",
+    "Email": "tosin@lendsqr.com",
+    "Phone": "07003309226",
+    "Status": "Active",
+    "Username": "Tosin Dokunmu",
+    "Organization": "Lendsqr"
+  },
+   {
+    "Date": "Apr 30, 2020 10:00 AM",
+    "Email": "grace@lendstar.com",
+    "Phone": "07060780922",
+    "Status": "Blacklisted",
+    "Username": "Grace Effiom",
+    "Organization": "Lendsqr"
+  },
+  {
+    "Date": "Apr 10, 2020 10:00 AM",
+    "Email": "tosin@lendsqr.com",
+    "Phone": "07003309226",
+    "Status": "inactive",
+    "Username": "Tosin Dokunmu",
+    "Organization": "Lendsqr"
+  },
+   {
+    "Date": "Apr 30, 2020 10:00 AM",
+    "Email": "grace@lendstar.com",
+    "Phone": "07060780922",
+    "Status": "inactive",
+    "Username": "Grace Effiom",
+    "Organization": "Lendsqr"
+  }
+]
